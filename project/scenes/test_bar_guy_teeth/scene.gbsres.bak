@@ -1,0 +1,47 @@
+{
+  "_resourceType": "scene",
+  "id": "79c70639-65dd-465e-b67a-feda239c2f82",
+  "_index": 16,
+  "name": "Test | Bar Guy | Teeth",
+  "backgroundId": "cd1c49bd-f950-4af1-a674-5aaaf8824ce1",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_17",
+  "x": 1040,
+  "y": 2664,
+  "script": [
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b",
+          "a"
+        ],
+        "override": true,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SCENE_POP_STATE",
+            "args": {
+              "fadeSpeed": "2"
+            },
+            "id": "18b9966b-4cf9-4ecf-8fe9-69ceb76c4079"
+          }
+        ]
+      },
+      "id": "fb9af465-e879-4560-a95c-0ae50daa2af8"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

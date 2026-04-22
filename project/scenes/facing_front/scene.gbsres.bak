@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "1260aeca-7c25-4596-be3b-cc8dd11f07af",
+  "_index": 4,
+  "name": "Facing Front",
+  "backgroundId": "128e9eeb-2f49-467b-840f-c7725269b9c3",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_6",
+  "x": 1008,
+  "y": 600,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "fc39f1db-dc44-4c7f-808b-0976cb4f05bb",
+  "name": "Kitchen | Neighbor",
+  "symbol": "bg_kitchen_neighbor_10_colo",
+  "tileColors": "",
+  "filename": "Kitchen | Neighbor.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

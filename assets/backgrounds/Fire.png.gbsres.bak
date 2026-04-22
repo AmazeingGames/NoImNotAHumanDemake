@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "2d048063-b3d9-400f-82d1-01be2b749ece",
+  "name": "Fire",
+  "symbol": "bg_fire",
+  "tileColors": "",
+  "filename": "Fire.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

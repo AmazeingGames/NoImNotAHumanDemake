@@ -1,0 +1,42 @@
+{
+  "_resourceType": "trigger",
+  "id": "6eb4813a-93c6-423e-a73a-b48d3b8bfc77",
+  "name": "Enter Facing Bedroom",
+  "prefabId": "b6c03b0b-1f69-40ca-8513-4c930f73d8db",
+  "x": 0,
+  "y": 16,
+  "symbol": "trigger_17",
+  "prefabScriptOverrides": {
+    "49536134-3326-437f-b89b-0c389353dce3": {
+      "id": "49536134-3326-437f-b89b-0c389353dce3",
+      "args": {
+        "x": {
+          "type": "number",
+          "value": 12
+        },
+        "y": {
+          "type": "number",
+          "value": 10
+        }
+      }
+    },
+    "21ca57e8-05ee-4f45-8ed9-044586608485": {
+      "id": "21ca57e8-05ee-4f45-8ed9-044586608485",
+      "args": {
+        "x": {
+          "type": "number",
+          "value": 12
+        },
+        "y": {
+          "type": "number",
+          "value": 10
+        }
+      }
+    }
+  },
+  "width": 20,
+  "height": 2,
+  "script": [],
+  "leaveScript": [],
+  "_index": 0
+}

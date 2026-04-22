@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "9144df3f-1f49-4181-842b-e53f38a36ad8",
+  "_index": 39,
+  "name": "Talk | Cat Lady",
+  "backgroundId": "d40736aa-0d13-4f45-8017-045ba816664d",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_23",
+  "x": 864,
+  "y": 2880,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

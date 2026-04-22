@@ -1,0 +1,42 @@
+{
+  "_resourceType": "triggerPrefab",
+  "id": "12d15c82-1d62-44c1-9005-dedc91aa9638",
+  "name": "Talk with Character",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "command": "EVENT_SCENE_RESET_STATE",
+      "args": {
+        "__collapse": true
+      },
+      "id": "c4886823-4511-4c3f-b7f5-d0ddc9db06c5"
+    },
+    {
+      "command": "EVENT_SCENE_PUSH_STATE",
+      "args": {
+        "__collapse": true
+      },
+      "id": "fcb8f6f8-baec-4975-b51b-213024e2f9be"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "0885a7ae-9af9-4de8-940b-5a1f496c5055",
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "direction": "",
+        "fadeSpeed": "2",
+        "__collapse": true
+      },
+      "id": "a7022306-5ddc-467c-ba02-746275383d01",
+      "children": {}
+    }
+  ],
+  "leaveScript": []
+}

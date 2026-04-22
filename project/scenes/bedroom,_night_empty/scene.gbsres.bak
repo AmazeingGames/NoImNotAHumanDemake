@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "8e0db9cd-84d4-4560-a84a-6fd4132ae8cc",
+  "_index": 30,
+  "name": "Bedroom, Night | Empty",
+  "backgroundId": "22bd4865-5174-4956-b493-4a9b11e6cab9",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_39",
+  "x": 456,
+  "y": 576,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

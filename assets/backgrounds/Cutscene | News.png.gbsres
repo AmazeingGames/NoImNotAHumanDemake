@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "be358877-63fd-4ed8-8b9a-846cc35f3ca5",
+  "name": "Cutscene | News",
+  "symbol": "bg_10_colors_4_fast_octree",
+  "tileColors": "",
+  "filename": "Cutscene | News.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

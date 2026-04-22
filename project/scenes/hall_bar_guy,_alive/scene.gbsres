@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "f94cc96f-79b7-4ca9-b1f4-4818ba57cfd0",
+  "_index": 21,
+  "name": "Hall | Bar Guy, Alive",
+  "backgroundId": "d40736aa-0d13-4f45-8017-045ba816664d",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_24",
+  "x": 688,
+  "y": 2664,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

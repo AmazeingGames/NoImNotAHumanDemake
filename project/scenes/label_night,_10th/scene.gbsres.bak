@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "764399c8-e96a-44a1-bdb4-cfa3ef5624fd",
+  "_index": 71,
+  "name": "Label | Night, 10th",
+  "backgroundId": "89437284-3568-411a-91b0-e6d03c3227d2",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_72",
+  "x": 4808,
+  "y": 1048,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

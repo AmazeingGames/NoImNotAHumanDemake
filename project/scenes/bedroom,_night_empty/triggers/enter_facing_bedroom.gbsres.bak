@@ -1,0 +1,15 @@
+{
+  "_resourceType": "trigger",
+  "id": "07060f01-b339-478b-a300-bd90e207b0ec",
+  "name": "Enter Facing Bedroom",
+  "prefabId": "b6c03b0b-1f69-40ca-8513-4c930f73d8db",
+  "x": 0,
+  "y": 16,
+  "symbol": "trigger_24",
+  "prefabScriptOverrides": {},
+  "width": 20,
+  "height": 2,
+  "script": [],
+  "leaveScript": [],
+  "_index": 0
+}

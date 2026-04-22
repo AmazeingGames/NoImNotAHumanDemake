@@ -1,0 +1,470 @@
+{
+  "_resourceType": "scene",
+  "id": "51882cee-4ce7-4960-9e40-cfcef4f11923",
+  "_index": 17,
+  "name": "Outside | Bar Guy",
+  "backgroundId": "2d1e7eb6-6a41-4170-ae54-bb3bd176a7fe",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 2,
+  "symbol": "scene_18",
+  "x": 3192,
+  "y": 824,
+  "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "1",
+        "value": {
+          "type": "number",
+          "value": 5
+        },
+        "__collapse": true
+      },
+      "id": "bc80205d-dddc-483f-af26-89648f5de354"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Can I come in?",
+          "I was taking \nshelter at a bar \ndown the road, \nbut...",
+          "They kicked me \nout. Just like \nthat.",
+          "Why? Hmph. I guess\nnot everyone there\nfound my \npersonality  \npalatable.",
+          "So what do you \nsay, my good man? ",
+          "Can I come in?"
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30,
+        "__collapse": true
+      },
+      "id": "039b4482-9f06-4639-8557-7cdb7079ea09"
+    },
+    {
+      "command": "EVENT_MENU",
+      "args": {
+        "variable": "L1",
+        "items": 2,
+        "option1": "Visitor?",
+        "option2": "Trouble?",
+        "option3": "",
+        "option4": "",
+        "option5": "",
+        "option6": "",
+        "option7": "",
+        "option8": "",
+        "cancelOnB": false,
+        "layout": "dialogue",
+        "cancelOnLastOption": false,
+        "__collapse": true
+      },
+      "id": "5e59606e-52b1-4b71-9a9d-0e4337a50b4c"
+    },
+    {
+      "command": "EVENT_SWITCH",
+      "args": {
+        "variable": "L1",
+        "choices": 2,
+        "__collapseCase0": false,
+        "__collapseCase1": false,
+        "__collapseCase2": false,
+        "__collapseCase3": false,
+        "__collapseCase4": false,
+        "__collapseCase5": false,
+        "__collapseCase6": false,
+        "__collapseCase7": false,
+        "__collapseCase8": false,
+        "__collapseCase9": false,
+        "__collapseCase10": false,
+        "__collapseCase11": false,
+        "__collapseCase12": false,
+        "__collapseCase13": false,
+        "__collapseCase14": false,
+        "__collapseCase15": false,
+        "__collapseElse": false,
+        "__collapse": true
+      },
+      "children": {
+        "true0": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Do I look like one\nof those monsters?",
+                "No, I’m not a \nVisitor. ",
+                "And you’re never \ngoing to get a \nstraight fucking \nanswer asking that\ndirectly anyway.",
+                "I guess things \nhere won’t be any \ndifferent from the\nbar. "
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": true
+            },
+            "id": "4101c7bd-00f2-4bfa-90f0-0c1733a08cfe"
+          }
+        ],
+        "true1": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "What do you \nconsider trouble?",
+                "Murder and \nviolence disgust \nme to my core. ",
+                "But I won't suffer\nthe trespasses of \nothers either.",
+                "I like good food \nand drink. I enjoy\na chat when I'm in\nthe mood.",
+                "Does that sound \nlike \"trouble\" \nto you? "
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": true
+            },
+            "id": "bb649cb7-5bdf-4e13-a48e-72da5c837279"
+          }
+        ],
+        "true2": [],
+        "true3": [],
+        "true4": [],
+        "true5": [],
+        "true6": [],
+        "true7": [],
+        "true8": [],
+        "true9": [],
+        "true10": [],
+        "true11": [],
+        "true12": [],
+        "true13": [],
+        "true14": [],
+        "true15": [],
+        "false": []
+      },
+      "id": "5f3bf0ac-f479-433f-94c2-c6ec66a9a230"
+    },
+    {
+      "command": "EVENT_MENU",
+      "args": {
+        "variable": "L2",
+        "items": 2,
+        "option1": "Kicked out?",
+        "option2": "Why here?",
+        "option3": "",
+        "option4": "",
+        "option5": "",
+        "option6": "",
+        "option7": "",
+        "option8": "",
+        "cancelOnB": false,
+        "layout": "dialogue",
+        "cancelOnLastOption": false,
+        "__collapse": true
+      },
+      "id": "801b8a16-7c51-4789-8226-fcb5a0e2ca5e"
+    },
+    {
+      "command": "EVENT_SWITCH",
+      "args": {
+        "variable": "L2",
+        "choices": 2,
+        "__collapseCase0": false,
+        "__collapseCase1": false,
+        "__collapseCase2": false,
+        "__collapseCase3": false,
+        "__collapseCase4": false,
+        "__collapseCase5": false,
+        "__collapseCase6": false,
+        "__collapseCase7": false,
+        "__collapseCase8": false,
+        "__collapseCase9": false,
+        "__collapseCase10": false,
+        "__collapseCase11": false,
+        "__collapseCase12": false,
+        "__collapseCase13": false,
+        "__collapseCase14": false,
+        "__collapseCase15": false,
+        "__collapseElse": false,
+        "__collapse": true
+      },
+      "children": {
+        "true0": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "...",
+                "I considered \nsaying something \nrude just now, \nbut thought better\nof it.",
+                "I told you \nalready:",
+                "someone there \ndidn't like me.\nGod knows who it \nwas.",
+                "Now that I think \nabout it, maybe\nit’s a good thing \nthey tossed me \nout.",
+                "They could have \neaten me alive \nback there and no\none would have \nfucking noticed. "
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": true
+            },
+            "id": "d5272afc-de92-46d4-a9c9-4930bae0247a"
+          }
+        ],
+        "true1": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "What else would I \ndo otherwise? ",
+                "Just stand outside\nand wait for the \nsun to take my \nskin?",
+                "No, I think I'd \nprefer to avoid\nthat.",
+                "As long as I'm \nalive, I'll look \nfor someone to \ntalk to. ",
+                "If that isn't \nhere, maybe I'll \nget lucky \nsomewhere else.",
+                "And if I have an \nounce of luck left\nin this life,",
+                "it might just be \nsomeone who's not \na complete \nasshole. "
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": true
+            },
+            "id": "41e62bb6-4f62-4eac-ad2c-e3aec38b61b0"
+          }
+        ],
+        "true2": [],
+        "true3": [],
+        "true4": [],
+        "true5": [],
+        "true6": [],
+        "true7": [],
+        "true8": [],
+        "true9": [],
+        "true10": [],
+        "true11": [],
+        "true12": [],
+        "true13": [],
+        "true14": [],
+        "true15": [],
+        "false": []
+      },
+      "id": "fab75a68-d5cc-41ba-9e35-d01c4a1518ee"
+    },
+    {
+      "command": "EVENT_MENU",
+      "args": {
+        "variable": "L0",
+        "items": 2,
+        "option1": "Come in.",
+        "option2": "Leave.",
+        "option3": "",
+        "option4": "",
+        "option5": "",
+        "option6": "",
+        "option7": "",
+        "option8": "",
+        "cancelOnB": true,
+        "layout": "dialogue",
+        "cancelOnLastOption": true,
+        "__collapse": true
+      },
+      "id": "3b6bbf80-4eca-415a-9fba-dd1e18bfcc54"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "L0"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "1",
+              "value": {
+                "type": "number",
+                "value": 6
+              },
+              "__collapse": true
+            },
+            "id": "0d9c89d4-5cca-4e0f-9e5e-652321725396"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Thank you. Trust \nin people doesn't\namount to a hill \nof beans these\ndays.",
+                "But I appreciate \nyour trust in me. \nPerhaps I even - ",
+                "Well, no, I \nshouldn’t promise \nanything. "
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": true
+            },
+            "id": "b44bd743-3027-4e3f-9c5d-f28b41de70a2"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "1",
+              "value": {
+                "type": "number",
+                "value": 8
+              },
+              "__collapse": true
+            },
+            "id": "53fc0370-675e-4b7f-b119-9cb8d43f5596"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Hm. I understand. ",
+                "...",
+                "I understand your \nreasoning, but it \nstill pisses me \noff. ",
+                "You're just as \ncowardly as \neveryone else in \nthis town. ",
+                "Sleep well, my \ngood man. ",
+                "And fuck you. "
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": false
+            },
+            "id": "2f7c5a4e-5e14-4956-b4ff-f883a2ec506b"
+          }
+        ]
+      },
+      "id": "c3ce7cb5-10ba-4d14-adfc-a653df107e13"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "7e8c6cd9-69b1-48da-8840-d5f0eff25979",
+        "x": {
+          "type": "number",
+          "value": 9
+        },
+        "y": {
+          "type": "number",
+          "value": 16
+        },
+        "direction": "",
+        "fadeSpeed": "2",
+        "__collapse": true
+      },
+      "id": "f9d5d54c-0873-4304-acb4-140d0a63a022"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "autoFadeEventCollapse": true
+}

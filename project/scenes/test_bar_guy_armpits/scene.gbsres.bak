@@ -1,0 +1,48 @@
+{
+  "_resourceType": "scene",
+  "id": "ef285cd6-dd3c-4a58-84ef-2e3ec932efac",
+  "_index": 26,
+  "name": "Test | Bar Guy | Armpits",
+  "backgroundId": "cd1c49bd-f950-4af1-a674-5aaaf8824ce1",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_28",
+  "x": 1568,
+  "y": 2664,
+  "script": [
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b",
+          "a"
+        ],
+        "override": true,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SCENE_POP_STATE",
+            "args": {
+              "fadeSpeed": "2",
+              "__collapse": true
+            },
+            "id": "7c60d2e6-9363-42f0-8dcb-934449e78148"
+          }
+        ]
+      },
+      "id": "289858fe-1ecd-4cac-abf8-be2960c33641"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

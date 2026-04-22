@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "18eb7451-2708-4fb2-9f53-8e4b7e52be8a",
+  "_index": 11,
+  "name": "Kitchen",
+  "backgroundId": "9a04463f-ef87-482e-bcbf-4d6373816682",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_13",
+  "x": 816,
+  "y": 392,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

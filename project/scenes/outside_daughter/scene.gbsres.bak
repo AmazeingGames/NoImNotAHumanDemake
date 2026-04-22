@@ -1,0 +1,70 @@
+{
+  "_resourceType": "scene",
+  "id": "6a181aa7-7c30-4fc4-ac3e-11c027ee761f",
+  "_index": 19,
+  "name": "Outside | Daughter",
+  "backgroundId": "4aceb11f-9a85-4aa8-867a-ed062b0fffed",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_20",
+  "x": 3224,
+  "y": 1240,
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Hi! Is my daddy \nhere?",
+          "Can you get him\nfor me?"
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30,
+        "__collapse": true
+      },
+      "id": "3dc966a4-52c9-407b-9da5-64c21a948747"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "417a0ef2-6024-42ea-b723-14f829c2a37c",
+        "x": {
+          "type": "number",
+          "value": 9
+        },
+        "y": {
+          "type": "number",
+          "value": 16
+        },
+        "direction": "",
+        "fadeSpeed": 2,
+        "__collapse": true
+      },
+      "id": "f8a92330-7b44-43db-94bf-646eed777e8a"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "autoFadeEventCollapse": true
+}

@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "5a91f372-fa3a-4cbc-b923-6a667f4f42a1",
+  "_index": 64,
+  "name": "Label | Night, 3rd",
+  "backgroundId": "89437284-3568-411a-91b0-e6d03c3227d2",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_65",
+  "x": 3576,
+  "y": 1048,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

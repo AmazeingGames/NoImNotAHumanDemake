@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "df55c773-754a-4855-98ec-ffe9790f8360",
+  "_index": 13,
+  "name": "Kitchen | Neighbor",
+  "backgroundId": "fc39f1db-dc44-4c7f-808b-0976cb4f05bb",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_14",
+  "x": 3208,
+  "y": 2592,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

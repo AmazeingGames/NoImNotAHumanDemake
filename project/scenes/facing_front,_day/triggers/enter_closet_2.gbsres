@@ -1,0 +1,15 @@
+{
+  "_resourceType": "trigger",
+  "id": "79706c58-8ba1-4377-97a9-d8c02183328a",
+  "name": "Enter Closet",
+  "prefabId": "b7361df2-434d-454e-bdb0-8012f44799f0",
+  "x": 5,
+  "y": 11,
+  "symbol": "trigger_41",
+  "prefabScriptOverrides": {},
+  "width": 1,
+  "height": 4,
+  "script": [],
+  "leaveScript": [],
+  "_index": 5
+}

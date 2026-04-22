@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "4bdfef8b-fafc-4ce5-8703-b782a83e05dd",
+  "_index": 32,
+  "name": "Facing Front, Night",
+  "backgroundId": "3953ebfe-9913-43da-9816-b636bb48dd49",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_41",
+  "x": 808,
+  "y": 576,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

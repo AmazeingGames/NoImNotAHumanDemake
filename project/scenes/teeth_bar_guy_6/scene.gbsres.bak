@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "a0fa16cd-6d2a-44a9-9133-ef76ff9ddc4f",
+  "_index": 36,
+  "name": "Teeth | Bar Guy",
+  "backgroundId": "cd1c49bd-f950-4af1-a674-5aaaf8824ce1",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_38",
+  "x": 1104,
+  "y": 2944,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

@@ -1,0 +1,30 @@
+{
+  "_resourceType": "trigger",
+  "id": "80fdca4c-b7f3-463e-b130-d0934f6f317a",
+  "name": "Exit to Hall",
+  "prefabId": "c81a12a4-807b-43e6-b7a2-39332d8be9b4",
+  "x": 18,
+  "y": 2,
+  "symbol": "trigger_10",
+  "prefabScriptOverrides": {
+    "3dae61fa-0f4c-4c66-a405-1a568e6807fb": {
+      "id": "3dae61fa-0f4c-4c66-a405-1a568e6807fb",
+      "args": {
+        "sceneId": "27041ba9-7588-44d6-9ff0-ee95a3a9c356",
+        "x": {
+          "type": "number",
+          "value": 9
+        },
+        "y": {
+          "type": "number",
+          "value": 16
+        }
+      }
+    }
+  },
+  "width": 2,
+  "height": 16,
+  "script": [],
+  "leaveScript": [],
+  "_index": 4
+}

@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "95aa190d-6c99-42ab-b0f3-3ff4e2091382",
+  "name": "Closet | Empty | Temp",
+  "symbol": "bg_closet_empty_temp",
+  "tileColors": "",
+  "filename": "Closet | Empty | Temp.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

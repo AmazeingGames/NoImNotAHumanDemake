@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "425c8054-cc9b-4b28-874d-46ad875e4b2e",
+  "name": "Facing Front Day",
+  "symbol": "bg_facing_front_day_10_colo",
+  "tileColors": "",
+  "filename": "Facing Front Day.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

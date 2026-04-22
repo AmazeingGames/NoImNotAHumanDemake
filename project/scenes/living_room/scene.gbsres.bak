@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "77457ade-8398-490f-b8f1-863a73f1c17f",
+  "_index": 9,
+  "name": "Living Room",
+  "backgroundId": "04a58b87-3000-4c94-b9c3-f8eedb54abb7",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_12",
+  "x": 640,
+  "y": 392,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

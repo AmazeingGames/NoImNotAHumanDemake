@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "1260aeca-7c25-4596-be3b-cc8dd11f07af",
+  "_index": 4,
+  "name": "Facing Front, Day",
+  "backgroundId": "425c8054-cc9b-4b28-874d-46ad875e4b2e",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_6",
+  "x": 808,
+  "y": 392,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

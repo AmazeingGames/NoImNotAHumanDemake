@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "b0dfa9d2-3ac1-4ad3-9d49-d301cd92ba95",
+  "name": "Outside | Neighbor | max",
+  "symbol": "bg_outside_neighbor_max",
+  "tileColors": "",
+  "filename": "Outside | Neighbor | max.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

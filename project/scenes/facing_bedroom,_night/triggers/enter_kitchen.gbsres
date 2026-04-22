@@ -1,0 +1,151 @@
+{
+  "_resourceType": "trigger",
+  "id": "e28448af-2ff0-4c2e-b2d8-b00fca776743",
+  "name": "Enter Kitchen",
+  "prefabId": "7f46f4a0-157b-422c-85e8-0da0f3cc51be",
+  "x": 15,
+  "y": 1,
+  "symbol": "trigger_32",
+  "prefabScriptOverrides": {},
+  "width": 3,
+  "height": 14,
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "10"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "I should check in\nthe morning."
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "0269425a-7314-41de-9c41-4776946bc51f",
+            "children": {}
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "13"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              },
+              "__collapseElse": false,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SWITCH_SCENE",
+                  "args": {
+                    "sceneId": "18eb7451-2708-4fb2-9f53-8e4b7e52be8a",
+                    "x": {
+                      "type": "number",
+                      "value": 9
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 16
+                    },
+                    "direction": "",
+                    "fadeSpeed": "2"
+                  },
+                  "id": "0c3c2a09-cca0-4086-a2bd-c5412eb76c0d",
+                  "children": {}
+                }
+              ],
+              "false": []
+            },
+            "id": "94be81b3-3fbb-479e-b664-2ccadfb52013"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "13"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": false,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SWITCH_SCENE",
+                  "args": {
+                    "sceneId": "df55c773-754a-4855-98ec-ffe9790f8360",
+                    "x": {
+                      "type": "number",
+                      "value": 9
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 16
+                    },
+                    "direction": "",
+                    "fadeSpeed": "2"
+                  },
+                  "id": "d38587d2-e4f3-4ce8-be65-36b7e9854b18",
+                  "children": {}
+                }
+              ],
+              "false": []
+            },
+            "id": "635c865d-8299-4b77-a7a2-70a7ae5ef1be"
+          }
+        ]
+      },
+      "id": "f09b8a1d-322e-4935-b949-5a8426594059"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 1
+}

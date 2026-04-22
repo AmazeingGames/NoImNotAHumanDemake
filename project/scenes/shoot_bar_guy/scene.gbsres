@@ -1,0 +1,35 @@
+{
+  "_resourceType": "scene",
+  "id": "cf3e1009-fc57-4b18-a6da-20ae5010d00b",
+  "_index": 36,
+  "name": "Shoot | Bar Guy",
+  "backgroundId": "6cb67cfe-5120-4eb6-ad1f-f2a8cc199022",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_46",
+  "x": 2272,
+  "y": 2664,
+  "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "1",
+        "value": {
+          "type": "number",
+          "value": 7
+        }
+      },
+      "id": "bc273f18-c007-4d83-b7bc-3a86eee6f0b2"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

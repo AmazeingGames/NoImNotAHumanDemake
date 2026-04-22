@@ -1,0 +1,15 @@
+{
+  "_resourceType": "trigger",
+  "id": "594ecc42-88ec-48f6-a4f9-b1aa15b037b0",
+  "name": "Change Scene",
+  "prefabId": "112a4557-de1f-4402-9287-cad19e41f935",
+  "x": 0,
+  "y": 16,
+  "symbol": "trigger_8",
+  "prefabScriptOverrides": {},
+  "width": 20,
+  "height": 2,
+  "script": [],
+  "leaveScript": [],
+  "_index": 0
+}

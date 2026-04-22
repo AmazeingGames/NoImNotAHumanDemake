@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "08f6c8f4-5321-401d-b82a-cae3092eabfe",
+  "_index": 3,
+  "name": "Hall | Empty",
+  "backgroundId": "5eb73ac6-e2a3-4cf7-83c6-1d58dc52abc1",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_5",
+  "x": 280,
+  "y": 816,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

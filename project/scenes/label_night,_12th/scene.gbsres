@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "525a3820-db1b-40db-8f1b-cda7126c3e0d",
+  "_index": 73,
+  "name": "Label | Night, 12th",
+  "backgroundId": "89437284-3568-411a-91b0-e6d03c3227d2",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_74",
+  "x": 5128,
+  "y": 296,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

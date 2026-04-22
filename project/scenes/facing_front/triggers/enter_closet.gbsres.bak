@@ -1,0 +1,54 @@
+{
+  "_resourceType": "trigger",
+  "id": "32404bb7-4a76-4fa1-87e5-4af5c4c68f65",
+  "name": "Enter Closet",
+  "prefabId": "c81a12a4-807b-43e6-b7a2-39332d8be9b4",
+  "x": 1,
+  "y": 0,
+  "symbol": "trigger_9",
+  "prefabScriptOverrides": {
+    "3dae61fa-0f4c-4c66-a405-1a568e6807fb": {
+      "id": "3dae61fa-0f4c-4c66-a405-1a568e6807fb",
+      "args": {
+        "sceneId": "5d06a389-c481-48a5-a4ba-3e71b118abd2",
+        "x": {
+          "type": "number",
+          "value": 9
+        },
+        "y": {
+          "type": "number",
+          "value": 16
+        }
+      }
+    },
+    "217563ca-ae03-4e12-b84c-0c57e9b99830": {
+      "id": "217563ca-ae03-4e12-b84c-0c57e9b99830",
+      "args": {
+        "text": [
+          "I should check in\nthe morning."
+        ]
+      }
+    },
+    "f479f9f1-6919-4114-8ad2-a235f85cc2c5": {
+      "id": "f479f9f1-6919-4114-8ad2-a235f85cc2c5",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "10"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        }
+      }
+    }
+  },
+  "width": 5,
+  "height": 14,
+  "script": [],
+  "leaveScript": [],
+  "_index": 2
+}

@@ -1,0 +1,83 @@
+{
+  "_resourceType": "scene",
+  "id": "c52e6e7e-f214-4722-bd28-da976b372dae",
+  "_index": 12,
+  "name": "Outside | Neighbor",
+  "backgroundId": "b0dfa9d2-3ac1-4ad3-9d49-d301cd92ba95",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 2,
+  "symbol": "scene_0",
+  "x": 3048,
+  "y": 1240,
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "I wanted to warn\nyou that some\nbad things are\ngoing to happen.",
+          "I'll be in the\nkitchen.",
+          "Talk with you more\nin the morning."
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30,
+        "__collapse": true
+      },
+      "id": "f279608a-b939-4a60-8eb5-ed9562c5db13"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "13",
+        "value": {
+          "type": "number",
+          "value": 6
+        },
+        "__collapse": true
+      },
+      "id": "b1eb6b25-09c1-4bf6-a0f4-fe05c30a94d4"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "7e8c6cd9-69b1-48da-8840-d5f0eff25979",
+        "x": {
+          "type": "number",
+          "value": 9
+        },
+        "y": {
+          "type": "number",
+          "value": 16
+        },
+        "direction": "",
+        "fadeSpeed": 2,
+        "__collapse": true
+      },
+      "id": "06ef65ec-a411-4950-8b31-5461fff9e190"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "autoFadeEventCollapse": true
+}

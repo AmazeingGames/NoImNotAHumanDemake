@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "1d893e64-32b8-481a-b92f-ca21eabcd88f",
+  "_index": 36,
+  "name": "Talk | Cashier Girl",
+  "backgroundId": "04438b0a-35c0-4fc0-817e-cf437d22fbaa",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_45",
+  "x": 4632,
+  "y": 2688,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

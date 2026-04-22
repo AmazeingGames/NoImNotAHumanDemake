@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "03dfbf41-fffc-4bab-9e65-b9783be3bba5",
+  "_index": 11,
+  "name": "Front Door",
+  "backgroundId": "32d1458f-164e-4112-a50e-6a0d6fd656fa",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_2",
+  "x": 1008,
+  "y": 392,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

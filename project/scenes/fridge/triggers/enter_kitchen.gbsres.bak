@@ -1,0 +1,15 @@
+{
+  "_resourceType": "trigger",
+  "id": "b5290147-e2cb-41d8-a41e-c67bbc772ea1",
+  "name": "Enter Kitchen",
+  "prefabId": "7f46f4a0-157b-422c-85e8-0da0f3cc51be",
+  "x": 0,
+  "y": 16,
+  "symbol": "trigger_22",
+  "prefabScriptOverrides": {},
+  "width": 20,
+  "height": 2,
+  "script": [],
+  "leaveScript": [],
+  "_index": 0
+}

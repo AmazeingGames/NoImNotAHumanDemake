@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "ef0539d2-4d01-48bc-8836-18bc048c59bc",
+  "_index": 24,
+  "name": "Scene 25",
+  "backgroundId": "6cb67cfe-5120-4eb6-ad1f-f2a8cc199022",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_25",
+  "x": 240,
+  "y": 1728,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

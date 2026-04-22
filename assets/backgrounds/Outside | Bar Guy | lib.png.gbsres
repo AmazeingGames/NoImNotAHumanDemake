@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "2d1e7eb6-6a41-4170-ae54-bb3bd176a7fe",
+  "name": "Outside | Bar Guy | lib",
+  "symbol": "bg_outside_bar_guy_lib",
+  "tileColors": "",
+  "filename": "Outside | Bar Guy | lib.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

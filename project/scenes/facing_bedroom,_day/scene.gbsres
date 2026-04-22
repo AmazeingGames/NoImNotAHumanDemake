@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "27041ba9-7588-44d6-9ff0-ee95a3a9c356",
+  "_index": 8,
+  "name": "Facing Bedroom, Day",
+  "backgroundId": "d539e9a2-8160-496d-b5cd-84290c7ee700",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_11",
+  "x": 632,
+  "y": 392,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

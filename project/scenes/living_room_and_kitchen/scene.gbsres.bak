@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "27041ba9-7588-44d6-9ff0-ee95a3a9c356",
+  "_index": 9,
+  "name": "Living Room and Kitchen",
+  "backgroundId": "470016e0-4239-4dbb-bb91-5e896ba768d1",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_11",
+  "x": 736,
+  "y": 600,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

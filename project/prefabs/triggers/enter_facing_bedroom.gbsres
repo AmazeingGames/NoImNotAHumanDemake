@@ -1,0 +1,80 @@
+{
+  "_resourceType": "triggerPrefab",
+  "id": "b6c03b0b-1f69-40ca-8513-4c930f73d8db",
+  "name": "Enter Facing Bedroom",
+  "prefabScriptOverrides": {},
+  "_index": 1,
+  "script": [
+    {
+      "command": "EVENT_ENGINE_FIELD_SET",
+      "args": {
+        "engineFieldKey": "fade_style",
+        "__collapse": false
+      },
+      "id": "a7099ebf-1340-483a-91d2-4c0ccd1ae2f8"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "10"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "27041ba9-7588-44d6-9ff0-ee95a3a9c356",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 16
+              },
+              "direction": "",
+              "fadeSpeed": 1,
+              "__collapse": false
+            },
+            "id": "49536134-3326-437f-b89b-0c389353dce3",
+            "children": {}
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "2f7af426-e1b0-4c79-a038-7aee87c2d394",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 16
+              },
+              "direction": "",
+              "fadeSpeed": 1,
+              "__collapse": false
+            },
+            "id": "21ca57e8-05ee-4f45-8ed9-044586608485"
+          }
+        ]
+      },
+      "id": "79801d85-0834-449f-8c28-84907a6c77b3"
+    }
+  ],
+  "leaveScript": []
+}

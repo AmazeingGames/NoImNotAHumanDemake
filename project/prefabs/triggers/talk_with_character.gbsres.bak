@@ -1,0 +1,27 @@
+{
+  "_resourceType": "triggerPrefab",
+  "id": "12d15c82-1d62-44c1-9005-dedc91aa9638",
+  "name": "Talk with Character",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "0885a7ae-9af9-4de8-940b-5a1f496c5055",
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "direction": "",
+        "fadeSpeed": "2"
+      },
+      "id": "a7022306-5ddc-467c-ba02-746275383d01",
+      "children": {}
+    }
+  ],
+  "leaveScript": []
+}

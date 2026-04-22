@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "c54ac3ea-2e72-408e-b2ba-31ba15692690",
+  "name": "Bathroom | Empty | Lib",
+  "symbol": "bg_bathroom_empty_lib",
+  "tileColors": "",
+  "filename": "Bathroom | Empty | Lib.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

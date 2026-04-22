@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "91bebfb9-79da-40ae-b2ff-d080df527ef2",
+  "name": "Front Door",
+  "symbol": "bg_front_door_cropped_maxim",
+  "tileColors": "",
+  "filename": "Front Door.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

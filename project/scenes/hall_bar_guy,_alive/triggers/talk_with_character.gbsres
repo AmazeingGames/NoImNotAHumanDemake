@@ -1,0 +1,15 @@
+{
+  "_resourceType": "trigger",
+  "id": "958edb9a-9ab2-4877-9905-d76f39749614",
+  "name": "Talk with Character",
+  "prefabId": "12d15c82-1d62-44c1-9005-dedc91aa9638",
+  "x": 6,
+  "y": 6,
+  "symbol": "trigger_26",
+  "prefabScriptOverrides": {},
+  "width": 3,
+  "height": 4,
+  "script": [],
+  "leaveScript": [],
+  "_index": 0
+}

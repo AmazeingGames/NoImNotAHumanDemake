@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "77457ade-8398-490f-b8f1-863a73f1c17f",
+  "_index": 9,
+  "name": "Living Room | Empty",
+  "backgroundId": "2e41eb41-1b39-4105-b6e4-909340af4953",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_12",
+  "x": 4832,
+  "y": 1344,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

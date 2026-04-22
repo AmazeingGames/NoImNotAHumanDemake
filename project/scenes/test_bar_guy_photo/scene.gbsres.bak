@@ -1,0 +1,48 @@
+{
+  "_resourceType": "scene",
+  "id": "f73cb41a-a5d1-438e-b8be-de7e921deb22",
+  "_index": 29,
+  "name": "Test | Bar Guy | Photo",
+  "backgroundId": "cd1c49bd-f950-4af1-a674-5aaaf8824ce1",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_37",
+  "x": 1920,
+  "y": 2664,
+  "script": [
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b",
+          "a"
+        ],
+        "override": true,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SCENE_POP_STATE",
+            "args": {
+              "fadeSpeed": "2",
+              "__collapse": true
+            },
+            "id": "62808779-f0a7-43b2-95fb-629e3b6f8fd0"
+          }
+        ]
+      },
+      "id": "c9b4213f-f737-4d61-9e89-beedce7c0b32"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "7e8c6cd9-69b1-48da-8840-d5f0eff25979",
+  "_index": 7,
+  "name": "Peephole",
+  "backgroundId": "2d048063-b3d9-400f-82d1-01be2b749ece",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_9",
+  "x": 1528,
+  "y": 168,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

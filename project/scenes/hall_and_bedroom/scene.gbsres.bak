@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "c16d18f9-f3b0-4e7a-9bfc-a139a8c44cc9",
+  "_index": 2,
+  "name": "Hall And Bedroom",
+  "backgroundId": "1efd288f-2843-4005-a3f5-06ff21772b73",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_0",
+  "x": 456,
+  "y": 600,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

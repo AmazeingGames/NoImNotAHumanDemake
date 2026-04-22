@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "3eb20d02-bf99-4ddc-b5b2-ba9e9c11ba6c",
+  "_index": 2,
+  "name": "Bedroom, Day | Empty",
+  "backgroundId": "1b53593c-510c-4e1f-8a5b-6f6665c84387",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_4",
+  "x": 456,
+  "y": 392,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

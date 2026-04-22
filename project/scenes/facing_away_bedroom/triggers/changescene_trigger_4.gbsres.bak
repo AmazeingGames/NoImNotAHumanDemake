@@ -1,0 +1,50 @@
+{
+  "_resourceType": "trigger",
+  "id": "e0368a19-6032-4f26-bac3-c4bc7650e978",
+  "name": "ChangeScene_Trigger",
+  "prefabId": "c81a12a4-807b-43e6-b7a2-39332d8be9b4",
+  "x": 6,
+  "y": 6,
+  "symbol": "trigger_16",
+  "prefabScriptOverrides": {
+    "3dae61fa-0f4c-4c66-a405-1a568e6807fb": {
+      "id": "3dae61fa-0f4c-4c66-a405-1a568e6807fb",
+      "args": {
+        "sceneId": "08f6c8f4-5321-401d-b82a-cae3092eabfe",
+        "x": {
+          "type": "number",
+          "value": 9
+        }
+      }
+    },
+    "217563ca-ae03-4e12-b84c-0c57e9b99830": {
+      "id": "217563ca-ae03-4e12-b84c-0c57e9b99830",
+      "args": {
+        "text": [
+          "I should check in\nthe morning."
+        ]
+      }
+    },
+    "f479f9f1-6919-4114-8ad2-a235f85cc2c5": {
+      "id": "f479f9f1-6919-4114-8ad2-a235f85cc2c5",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "10"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        }
+      }
+    }
+  },
+  "width": 2,
+  "height": 6,
+  "script": [],
+  "leaveScript": [],
+  "_index": 3
+}

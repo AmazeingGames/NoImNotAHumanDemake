@@ -1,0 +1,26 @@
+{
+  "_resourceType": "background",
+  "id": "457beaeb-6348-4b2f-9ea2-6b308381a41a",
+  "name": "image(3)",
+  "symbol": "sprite_image_3_",
+  "tileColors": "",
+  "states": [
+    "76d34423-e7b0-4c99-a68d-48ee6d25b47f"
+  ],
+  "numTiles": 0,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "image(3).png",
+  "width": 20,
+  "height": 18,
+  "checksum": "e3e3240519ee90072fa7213562ae9949b2e4c07e",
+  "imageWidth": 160,
+  "imageHeight": 144
+}

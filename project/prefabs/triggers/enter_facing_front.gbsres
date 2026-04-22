@@ -1,0 +1,71 @@
+{
+  "_resourceType": "triggerPrefab",
+  "id": "1ecd4732-a863-434b-8207-4e362d981554",
+  "name": "Enter Facing Front",
+  "prefabScriptOverrides": {},
+  "_index": 0,
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "10"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "1260aeca-7c25-4596-be3b-cc8dd11f07af",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 16
+              },
+              "direction": "",
+              "fadeSpeed": 1,
+              "__collapse": false
+            },
+            "id": "6da79b64-64a9-4303-b0ad-26aa007eb7c5",
+            "children": {}
+          }
+        ],
+        "false": []
+      },
+      "id": "a7de383f-3328-4637-b131-0aba9815687f"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "4bdfef8b-fafc-4ce5-8703-b782a83e05dd",
+        "x": {
+          "type": "number",
+          "value": 9
+        },
+        "y": {
+          "type": "number",
+          "value": 16
+        },
+        "direction": "",
+        "fadeSpeed": 1,
+        "__collapse": false
+      },
+      "id": "af101f48-409d-4eba-a42d-08b0295ebd77",
+      "children": {}
+    }
+  ],
+  "leaveScript": []
+}

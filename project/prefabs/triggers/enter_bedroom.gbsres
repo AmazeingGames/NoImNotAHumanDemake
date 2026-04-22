@@ -1,0 +1,72 @@
+{
+  "_resourceType": "triggerPrefab",
+  "id": "5d6214dd-75c1-4db2-adc8-254ae0ffa9dd",
+  "name": "Enter Bedroom",
+  "prefabScriptOverrides": {},
+  "_index": 4,
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "10"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        },
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "3eb20d02-bf99-4ddc-b5b2-ba9e9c11ba6c",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 16
+              },
+              "direction": "",
+              "fadeSpeed": 1,
+              "__collapse": true
+            },
+            "id": "5b235922-3ef4-4737-86aa-6c6d352c57ca",
+            "children": {}
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "8e0db9cd-84d4-4560-a84a-6fd4132ae8cc",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 16
+              },
+              "direction": "",
+              "fadeSpeed": 1,
+              "__collapse": true
+            },
+            "id": "d9c006a2-1113-4166-a9fd-2cd871d1a6d9",
+            "children": {}
+          }
+        ]
+      },
+      "id": "19e7f9e3-4319-4589-bdba-f214ac0f4fe1"
+    }
+  ],
+  "leaveScript": []
+}

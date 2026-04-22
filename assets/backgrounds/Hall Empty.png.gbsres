@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "5eb73ac6-e2a3-4cf7-83c6-1d58dc52abc1",
+  "name": "Hall Empty",
+  "symbol": "bg_hall_empty_max_coverage",
+  "tileColors": "",
+  "filename": "Hall Empty.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

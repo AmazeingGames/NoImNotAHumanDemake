@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "423137c1-228f-4a4a-9535-abb202eef2ab",
+  "name": "Kitchen | Empty",
+  "symbol": "bg_kitchen_10_colors_32_max",
+  "tileColors": "",
+  "filename": "Kitchen | Empty.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

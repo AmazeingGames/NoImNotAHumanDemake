@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "3e36e70d-a3fa-46d6-b585-1764e62037e3",
+  "_index": 61,
+  "name": "Label | Night, 31st",
+  "backgroundId": "89437284-3568-411a-91b0-e6d03c3227d2",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_38",
+  "x": 3016,
+  "y": 296,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "e2937acb-739e-4631-b326-d315e912fa59",
+  "_index": 6,
+  "name": "Bathroom",
+  "backgroundId": "784ae3f5-d7c8-4937-8105-63211e9c730f",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_7",
+  "x": 1192,
+  "y": 600,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

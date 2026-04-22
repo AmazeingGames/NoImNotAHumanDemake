@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "2f7af426-e1b0-4c79-a038-7aee87c2d394",
+  "_index": 31,
+  "name": "Facing Bedroom, Night",
+  "backgroundId": "90ab1103-63f0-43c8-9f4e-b207b5a44006",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_40",
+  "x": 632,
+  "y": 576,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

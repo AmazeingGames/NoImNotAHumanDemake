@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "90ab1103-63f0-43c8-9f4e-b207b5a44006",
+  "name": "Facing Bedroom Night",
+  "symbol": "bg_facing_bedroom_night_10_",
+  "tileColors": "",
+  "filename": "Facing Bedroom Night.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

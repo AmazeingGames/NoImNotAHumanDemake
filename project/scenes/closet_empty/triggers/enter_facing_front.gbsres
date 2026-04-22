@@ -1,0 +1,42 @@
+{
+  "_resourceType": "trigger",
+  "id": "00eeeb4a-40b8-4fbd-bc73-a0fb770860f2",
+  "name": "Enter Facing Front",
+  "prefabId": "1ecd4732-a863-434b-8207-4e362d981554",
+  "x": 0,
+  "y": 16,
+  "symbol": "trigger_13",
+  "prefabScriptOverrides": {
+    "6da79b64-64a9-4303-b0ad-26aa007eb7c5": {
+      "id": "6da79b64-64a9-4303-b0ad-26aa007eb7c5",
+      "args": {
+        "x": {
+          "type": "number",
+          "value": 4
+        },
+        "y": {
+          "type": "number",
+          "value": 10
+        }
+      }
+    },
+    "af101f48-409d-4eba-a42d-08b0295ebd77": {
+      "id": "af101f48-409d-4eba-a42d-08b0295ebd77",
+      "args": {
+        "x": {
+          "type": "number",
+          "value": 4
+        },
+        "y": {
+          "type": "number",
+          "value": 10
+        }
+      }
+    }
+  },
+  "width": 20,
+  "height": 2,
+  "script": [],
+  "leaveScript": [],
+  "_index": 0
+}

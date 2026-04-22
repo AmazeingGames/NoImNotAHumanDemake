@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "f94cc96f-79b7-4ca9-b1f4-4818ba57cfd0",
+  "_index": 23,
+  "name": "Hall | Bar Guy",
+  "backgroundId": "72d19853-7217-4a5a-8973-988bfb862b76",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_24",
+  "x": 368,
+  "y": 960,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

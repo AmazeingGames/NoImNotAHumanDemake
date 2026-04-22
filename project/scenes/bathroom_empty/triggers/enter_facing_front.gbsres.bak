@@ -1,0 +1,15 @@
+{
+  "_resourceType": "trigger",
+  "id": "6ed9d4cc-0343-42fe-9b42-9191d9a27204",
+  "name": "Enter Facing Front",
+  "prefabId": "1ecd4732-a863-434b-8207-4e362d981554",
+  "x": 0,
+  "y": 16,
+  "symbol": "trigger_12",
+  "prefabScriptOverrides": {},
+  "width": 20,
+  "height": 2,
+  "script": [],
+  "leaveScript": [],
+  "_index": 0
+}

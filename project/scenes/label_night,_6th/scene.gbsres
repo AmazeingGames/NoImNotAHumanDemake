@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "e73d1ea4-ec47-464e-ade9-95d1cb2738a4",
+  "_index": 67,
+  "name": "Label | Night, 6th",
+  "backgroundId": "89437284-3568-411a-91b0-e6d03c3227d2",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_68",
+  "x": 4072,
+  "y": 296,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

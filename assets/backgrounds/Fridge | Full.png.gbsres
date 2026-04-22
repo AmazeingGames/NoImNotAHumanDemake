@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "72d256e7-c567-4b9b-adc7-a97e58b09f24",
+  "name": "Fridge | Full",
+  "symbol": "bg_fridge_full_10_colors_32",
+  "tileColors": "",
+  "filename": "Fridge | Full.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

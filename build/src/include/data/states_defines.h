@@ -1,0 +1,6 @@
+#ifndef STATES_DEFINES_H
+#define STATES_DEFINES_H
+
+#define PROJECTILES_COLLISION_SPREAD     SPREAD_4
+
+#endif

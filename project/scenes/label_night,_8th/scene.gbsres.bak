@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "7b056ff9-3219-44bc-9967-ff14ec342658",
+  "_index": 69,
+  "name": "Label | Night, 8th",
+  "backgroundId": "89437284-3568-411a-91b0-e6d03c3227d2",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_70",
+  "x": 4456,
+  "y": 1048,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

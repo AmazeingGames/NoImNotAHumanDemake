@@ -1,0 +1,15 @@
+{
+  "_resourceType": "triggerPrefab",
+  "id": "67bb76ae-1987-41e5-acc3-fdcf1487cd1f",
+  "name": "Enter Previous",
+  "script": [
+    {
+      "command": "EVENT_SCENE_POP_ALL_STATE",
+      "args": {
+        "fadeSpeed": "2"
+      },
+      "id": "6f5a4844-17de-4453-8915-e91dba98a947"
+    }
+  ],
+  "leaveScript": []
+}

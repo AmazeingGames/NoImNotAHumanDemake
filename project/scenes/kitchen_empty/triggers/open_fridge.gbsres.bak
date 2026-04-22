@@ -1,0 +1,15 @@
+{
+  "_resourceType": "trigger",
+  "id": "8d3c459d-7715-4e88-989d-657b8f9b43fc",
+  "name": "Open Fridge",
+  "prefabId": "9b0d6767-3d09-49a4-a981-bb7c5ab86dcd",
+  "x": 15,
+  "y": 3,
+  "symbol": "trigger_22",
+  "prefabScriptOverrides": {},
+  "width": 3,
+  "height": 9,
+  "script": [],
+  "leaveScript": [],
+  "_index": 1
+}

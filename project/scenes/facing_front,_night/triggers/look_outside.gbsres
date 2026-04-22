@@ -1,0 +1,15 @@
+{
+  "_resourceType": "trigger",
+  "id": "7a056f9e-cc71-4593-beed-65dc167e219b",
+  "name": "Look Outside",
+  "prefabId": "e0eae4f5-f373-404e-bcd8-7fa879319684",
+  "x": 9,
+  "y": 6,
+  "symbol": "trigger_39",
+  "prefabScriptOverrides": {},
+  "width": 2,
+  "height": 6,
+  "script": [],
+  "leaveScript": [],
+  "_index": 3
+}

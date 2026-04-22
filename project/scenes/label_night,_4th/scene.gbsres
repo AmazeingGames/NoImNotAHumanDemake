@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "3b347e3d-d624-4220-b79a-f8f53eb1776e",
+  "_index": 65,
+  "name": "Label | Night, 4th",
+  "backgroundId": "89437284-3568-411a-91b0-e6d03c3227d2",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_66",
+  "x": 3720,
+  "y": 296,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

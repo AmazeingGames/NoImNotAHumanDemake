@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "002f80ef-7d3b-4cdc-b4d8-267b14aae05d",
+  "name": "Title",
+  "symbol": "bg_title_cropped_fast_octre",
+  "tileColors": "",
+  "filename": "Title.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

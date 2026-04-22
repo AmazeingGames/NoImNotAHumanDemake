@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "7ec8c41e-a51c-4f6d-8a15-28fe41166749",
+  "_index": 63,
+  "name": "Label | Night, 2nd",
+  "backgroundId": "89437284-3568-411a-91b0-e6d03c3227d2",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_64",
+  "x": 3368,
+  "y": 296,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

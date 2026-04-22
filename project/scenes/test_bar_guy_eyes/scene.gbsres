@@ -1,0 +1,48 @@
+{
+  "_resourceType": "scene",
+  "id": "ecaa422f-cd3d-476a-a1f8-0f835dc1c57e",
+  "_index": 24,
+  "name": "Test | Bar Guy | Eyes",
+  "backgroundId": "cd1c49bd-f950-4af1-a674-5aaaf8824ce1",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_27",
+  "x": 1392,
+  "y": 2664,
+  "script": [
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b",
+          "a"
+        ],
+        "override": true,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SCENE_POP_STATE",
+            "args": {
+              "fadeSpeed": "2",
+              "__collapse": true
+            },
+            "id": "9b9a770b-8cc1-4194-bb82-8a4945cf84bd"
+          }
+        ]
+      },
+      "id": "014e587e-72b0-4350-880d-24417327aece"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

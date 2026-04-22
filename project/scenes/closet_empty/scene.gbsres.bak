@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "5d06a389-c481-48a5-a4ba-3e71b118abd2",
+  "_index": 6,
+  "name": "Closet | Empty",
+  "backgroundId": "95aa190d-6c99-42ab-b0f3-3ff4e2091382",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_8",
+  "x": 872,
+  "y": 816,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

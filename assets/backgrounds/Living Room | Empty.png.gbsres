@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "2e41eb41-1b39-4105-b6e4-909340af4953",
+  "name": "Living Room | Empty",
+  "symbol": "bg_livingroom_color",
+  "tileColors": "",
+  "filename": "Living Room | Empty.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

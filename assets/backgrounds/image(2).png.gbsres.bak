@@ -1,0 +1,26 @@
+{
+  "_resourceType": "background",
+  "id": "43989426-5e55-4804-90d9-b965a0807378",
+  "name": "image(2)",
+  "symbol": "sprite_image_2_",
+  "states": [
+    "911a451b-5753-4056-9879-1d6809ce50df"
+  ],
+  "numTiles": 0,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "image(2).png",
+  "width": 20,
+  "height": 18,
+  "checksum": "30153b1f6dd9472c545c126a4797493fb12d40a8",
+  "tileColors": "",
+  "imageWidth": 160,
+  "imageHeight": 144
+}

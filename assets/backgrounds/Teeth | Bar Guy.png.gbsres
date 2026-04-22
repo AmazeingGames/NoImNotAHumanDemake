@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "cd1c49bd-f950-4af1-a674-5aaaf8824ce1",
+  "name": "Teeth | Bar Guy",
+  "symbol": "bg_bar_guy_teeth_10_99_lib",
+  "tileColors": "",
+  "filename": "Teeth | Bar Guy.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

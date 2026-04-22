@@ -1,0 +1,32 @@
+{
+  "_resourceType": "trigger",
+  "id": "ac26bcbe-abde-47b9-a67b-261190c2ebf8",
+  "name": "Enter Bathroom",
+  "prefabId": "c81a12a4-807b-43e6-b7a2-39332d8be9b4",
+  "x": 13,
+  "y": 2,
+  "symbol": "trigger_5",
+  "prefabScriptOverrides": {
+    "f479f9f1-6919-4114-8ad2-a235f85cc2c5": {
+      "id": "f479f9f1-6919-4114-8ad2-a235f85cc2c5",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "10"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        }
+      }
+    }
+  },
+  "width": 2,
+  "height": 12,
+  "script": [],
+  "leaveScript": [],
+  "_index": 3
+}

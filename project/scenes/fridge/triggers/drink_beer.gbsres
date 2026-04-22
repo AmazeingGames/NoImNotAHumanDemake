@@ -1,0 +1,15 @@
+{
+  "_resourceType": "trigger",
+  "id": "09580f4a-040a-4e95-8427-310656b666ba",
+  "name": "Drink Beer",
+  "prefabId": "4dd097db-a419-488d-b7e6-f6dd75bc265f",
+  "x": 4,
+  "y": 6,
+  "symbol": "trigger_25",
+  "prefabScriptOverrides": {},
+  "width": 7,
+  "height": 5,
+  "script": [],
+  "leaveScript": [],
+  "_index": 0
+}

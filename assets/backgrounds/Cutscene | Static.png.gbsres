@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "0dc457b1-db76-4864-8810-272a9c243b2b",
+  "name": "Cutscene | Static",
+  "symbol": "bg_static_natural",
+  "tileColors": "",
+  "filename": "Cutscene | Static.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

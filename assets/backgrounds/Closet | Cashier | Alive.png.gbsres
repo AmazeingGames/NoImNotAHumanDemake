@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "acbbd3be-36b4-4cf1-bc19-877b6b002eb6",
+  "name": "Closet | Cashier | Alive",
+  "symbol": "bg_closet_cashier_alive_max",
+  "tileColors": "",
+  "filename": "Closet | Cashier | Alive.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

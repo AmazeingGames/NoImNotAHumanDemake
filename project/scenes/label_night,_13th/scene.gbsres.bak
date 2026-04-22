@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "37bea692-f714-4eee-b904-07d84e3693e3",
+  "_index": 74,
+  "name": "Label | Night, 13th",
+  "backgroundId": "89437284-3568-411a-91b0-e6d03c3227d2",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_75",
+  "x": 5336,
+  "y": 1048,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

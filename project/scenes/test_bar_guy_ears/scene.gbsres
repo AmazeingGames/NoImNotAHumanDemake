@@ -1,0 +1,48 @@
+{
+  "_resourceType": "scene",
+  "id": "9c1d11f7-acec-4214-a924-aee1460cb4b1",
+  "_index": 26,
+  "name": "Test | Bar Guy | Ears",
+  "backgroundId": "cd1c49bd-f950-4af1-a674-5aaaf8824ce1",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_29",
+  "x": 1744,
+  "y": 2664,
+  "script": [
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b",
+          "a"
+        ],
+        "override": true,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SCENE_POP_STATE",
+            "args": {
+              "fadeSpeed": "2",
+              "__collapse": true
+            },
+            "id": "0c8fdc95-4510-4d98-a990-cc889ded837a"
+          }
+        ]
+      },
+      "id": "9f643892-9de3-4149-9491-39c0265d0bfa"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

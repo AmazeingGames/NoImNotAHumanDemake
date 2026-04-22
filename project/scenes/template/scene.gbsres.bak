@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "17818f95-6200-4c93-b49a-b484d59fd894",
+  "_index": 9,
+  "name": "Template",
+  "backgroundId": "76ab9d69-19c2-47c3-b6f0-f37028a8f357",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_10",
+  "x": 60,
+  "y": 400,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

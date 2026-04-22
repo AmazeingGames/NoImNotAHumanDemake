@@ -1,0 +1,34 @@
+{
+  "_resourceType": "trigger",
+  "id": "5a52eb4a-b1b6-4ea4-921a-02e570816e5f",
+  "name": "Enter Bedroom",
+  "prefabId": "5d6214dd-75c1-4db2-adc8-254ae0ffa9dd",
+  "x": 9,
+  "y": 6,
+  "symbol": "trigger_19",
+  "prefabScriptOverrides": {},
+  "width": 2,
+  "height": 6,
+  "script": [
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "3eb20d02-bf99-4ddc-b5b2-ba9e9c11ba6c",
+        "x": {
+          "type": "number",
+          "value": 9
+        },
+        "y": {
+          "type": "number",
+          "value": 16
+        },
+        "direction": "",
+        "fadeSpeed": "2"
+      },
+      "id": "9d525e69-1ae0-46f0-94c8-6367ccaadd08",
+      "children": {}
+    }
+  ],
+  "leaveScript": [],
+  "_index": 4
+}

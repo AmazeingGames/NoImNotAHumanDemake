@@ -1,0 +1,36 @@
+{
+  "_resourceType": "triggerPrefab",
+  "id": "9b0d6767-3d09-49a4-a981-bb7c5ab86dcd",
+  "name": "Open Fridge",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "command": "EVENT_SCENE_PUSH_STATE",
+      "args": {
+        "__collapse": true
+      },
+      "id": "17c5e22c-175d-4def-8676-7afa5738a0bf",
+      "children": {}
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "95b11fbd-cc61-4b7e-b1f1-2f5c1f1b33b2",
+        "x": {
+          "type": "number",
+          "value": 9
+        },
+        "y": {
+          "type": "number",
+          "value": 16
+        },
+        "direction": "",
+        "fadeSpeed": 1,
+        "__collapse": true
+      },
+      "id": "63b85039-5438-4e94-8aeb-8409ab05147e",
+      "children": {}
+    }
+  ],
+  "leaveScript": []
+}

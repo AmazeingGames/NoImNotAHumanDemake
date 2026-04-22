@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "22bd4865-5174-4956-b493-4a9b11e6cab9",
+  "name": "Bedroom | Empty | Night ",
+  "symbol": "bg_bedroom_night_lib",
+  "tileColors": "",
+  "filename": "Bedroom | Empty | Night .png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

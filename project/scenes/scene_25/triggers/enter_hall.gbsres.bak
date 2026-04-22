@@ -1,0 +1,15 @@
+{
+  "_resourceType": "trigger",
+  "id": "a66ade9f-0a64-43b1-a8d5-77ab163a3414",
+  "name": "Enter Hall",
+  "prefabId": "1da3d146-e1ab-452e-8795-57d8f396c7f8",
+  "x": 0,
+  "y": 16,
+  "symbol": "trigger_26",
+  "prefabScriptOverrides": {},
+  "width": 20,
+  "height": 2,
+  "script": [],
+  "leaveScript": [],
+  "_index": 0
+}

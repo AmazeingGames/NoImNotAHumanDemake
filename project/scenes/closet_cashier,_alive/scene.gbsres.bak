@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "79ba6b89-6e09-4d26-9b74-935180916409",
+  "_index": 35,
+  "name": "Closet | Cashier, Alive",
+  "backgroundId": "acbbd3be-36b4-4cf1-bc19-877b6b002eb6",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_44",
+  "x": 4450.640776699029,
+  "y": 2689.4757281553398,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

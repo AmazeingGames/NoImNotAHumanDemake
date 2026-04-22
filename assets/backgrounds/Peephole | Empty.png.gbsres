@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "89437284-3568-411a-91b0-e6d03c3227d2",
+  "name": "Peephole | Empty",
+  "symbol": "bg_peephole_libi",
+  "tileColors": "",
+  "filename": "Peephole | Empty.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

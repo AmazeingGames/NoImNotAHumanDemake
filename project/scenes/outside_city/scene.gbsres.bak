@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "7e8c6cd9-69b1-48da-8840-d5f0eff25979",
+  "_index": 7,
+  "name": "Outside | City",
+  "backgroundId": "89437284-3568-411a-91b0-e6d03c3227d2",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 2,
+  "symbol": "scene_9",
+  "x": 2432,
+  "y": 520,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

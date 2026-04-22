@@ -1,0 +1,15 @@
+{
+  "_resourceType": "trigger",
+  "id": "95b65a0b-ff02-4d83-bf7b-2473e710e062",
+  "name": "Go to Sleep",
+  "prefabId": "cbcbff91-f1ca-4bcb-96b3-22bf68e0ae00",
+  "x": 4,
+  "y": 12,
+  "symbol": "trigger_1",
+  "prefabScriptOverrides": {},
+  "width": 16,
+  "height": 3,
+  "script": [],
+  "leaveScript": [],
+  "_index": 1
+}

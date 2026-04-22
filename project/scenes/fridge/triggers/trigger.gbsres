@@ -1,0 +1,23 @@
+{
+  "_resourceType": "trigger",
+  "id": "dba3f0ac-ae4a-44c6-a1a2-eb28b767448f",
+  "name": "",
+  "prefabId": "",
+  "x": 0,
+  "y": 16,
+  "symbol": "trigger_21",
+  "prefabScriptOverrides": {},
+  "width": 20,
+  "height": 2,
+  "script": [
+    {
+      "command": "EVENT_SCENE_POP_STATE",
+      "args": {
+        "fadeSpeed": 1
+      },
+      "id": "d6d311d5-8e59-46a5-8a17-0944d1108e57"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 1
+}

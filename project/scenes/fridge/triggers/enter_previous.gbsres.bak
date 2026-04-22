@@ -1,0 +1,15 @@
+{
+  "_resourceType": "trigger",
+  "id": "c4250b0f-9a6e-4053-97b8-766a1a9e10f6",
+  "name": "Enter Previous",
+  "prefabId": "67bb76ae-1987-41e5-acc3-fdcf1487cd1f",
+  "x": 0,
+  "y": 16,
+  "symbol": "trigger_8",
+  "prefabScriptOverrides": {},
+  "width": 20,
+  "height": 2,
+  "script": [],
+  "leaveScript": [],
+  "_index": 1
+}

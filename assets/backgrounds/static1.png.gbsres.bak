@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "9d5f8e88-9cac-49f1-b6f9-bdfeb2265a45",
+  "name": "static1",
+  "symbol": "bg_static1",
+  "tileColors": "",
+  "filename": "static1.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "1b53593c-510c-4e1f-8a5b-6f6665c84387",
+  "name": "Bedroom | Empty | Day",
+  "symbol": "bg_bedroom_day_med",
+  "tileColors": "",
+  "filename": "Bedroom | Empty | Day.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

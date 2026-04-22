@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "d539e9a2-8160-496d-b5cd-84290c7ee700",
+  "name": "Facing Bedroom Day",
+  "symbol": "bg_facing_bedroom_day_10_co",
+  "tileColors": "",
+  "filename": "Facing Bedroom Day.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

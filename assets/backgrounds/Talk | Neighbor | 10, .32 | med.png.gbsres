@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "ad9a9140-b8e2-40ed-a1c0-25abf710583a",
+  "name": "Talk | Neighbor | 10, .32 | med",
+  "symbol": "bg_talk_neighbor_10_32_med",
+  "tileColors": "",
+  "filename": "Talk | Neighbor | 10, .32 | med.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true
+}

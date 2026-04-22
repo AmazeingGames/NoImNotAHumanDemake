@@ -1,0 +1,86 @@
+{
+  "_resourceType": "scene",
+  "id": "e362b5d5-fee4-4329-9f79-316d66b82f24",
+  "_index": 15,
+  "name": "Cutscene | News",
+  "backgroundId": "be358877-63fd-4ed8-8b9a-846cc35f3ca5",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "POINTNCLICK",
+  "colorModeOverride": "none",
+  "paletteIds": [
+    "2690dcd1-05d6-47c3-9db8-45357f3280dd",
+    "25645933-9257-4054-a5c1-57e3c523b9be",
+    "513c4fa5-2df5-4c07-9fea-6d9803f4e371",
+    "de7d190a-b581-42da-961b-c633c3ab7aa3",
+    "f8eaf2ee-c6ac-4470-8b29-53a939483230",
+    "63d8629c-acf7-4996-bfc3-e60b63bc28ef",
+    "adfeb0a3-448a-40d7-bee7-85f9a15f07d6",
+    "default-ui",
+    "04806dcb-1bee-44aa-9e93-13acd472c0dc",
+    "02255edf-0732-4d20-a87b-fc8517ada892"
+  ],
+  "spritePaletteIds": [],
+  "collisions": "00168+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_16",
+  "x": 256,
+  "y": 392,
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "The sun is getting\nhotter. ",
+          "Stay inside.",
+          "On other news..."
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "eafb1906-f52e-468c-8265-49f823dcf351"
+    },
+    {
+      "command": "EVENT_ENGINE_FIELD_SET",
+      "args": {
+        "engineFieldKey": "fade_style"
+      },
+      "id": "8c909dc9-ae62-46c0-b314-1089744433de"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "3eb20d02-bf99-4ddc-b5b2-ba9e9c11ba6c",
+        "x": {
+          "type": "number",
+          "value": 9
+        },
+        "y": {
+          "type": "number",
+          "value": 12
+        },
+        "direction": "",
+        "fadeSpeed": 2
+      },
+      "id": "e295bafe-1751-465a-9f81-838b18513b81"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}
